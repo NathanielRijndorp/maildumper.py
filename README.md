@@ -23,7 +23,7 @@ This script connects to a mail service using valid credentials, lists inbox mess
   * `-p` for password
 * Lists inbox message headers
 * Dumps full messages as `.eml` files
-* Supports custom ports
+* Supports custhomas ports
 * Supports max message limit
 * Supports insecure TLS mode for labs/CTFs
 
@@ -58,7 +58,7 @@ Actions:
 You can combine both actions:
 
 ```bash
-python3 maildumper.py -t <target> --proto imaps -u 'tom' -p 'password' --dump-inbox --dump-mail
+python3 maildumper.py -t <target> --proto imaps -u 'thomas' -p 'password' --dump-inbox --dump-mail
 ```
 
 ---
@@ -68,19 +68,19 @@ python3 maildumper.py -t <target> --proto imaps -u 'tom' -p 'password' --dump-in
 ### List Inbox
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'tom' -p 'password' --dump-inbox --insecure
+python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'thomas' -p 'password' --dump-inbox --insecure
 ```
 
 ### Dump All Mailboxes
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'tom' -p 'password' --dump-mail --insecure
+python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'thomas' -p 'password' --dump-mail --insecure
 ```
 
 ### List Inbox and Dump All Mail
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'tom' -p 'password' --dump-inbox --dump-mail --insecure
+python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'thomas' -p 'password' --dump-inbox --dump-mail --insecure
 ```
 
 ---
@@ -88,7 +88,7 @@ python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'tom' -p 'password' --dump
 ## IMAP STARTTLS Example
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto imap-starttls -u 'tom' -p 'password' --dump-mail --insecure
+python3 maildumper.py -t 10.10.10.10 --proto imap-starttls -u 'thomas' -p 'password' --dump-mail --insecure
 ```
 
 ---
@@ -96,7 +96,7 @@ python3 maildumper.py -t 10.10.10.10 --proto imap-starttls -u 'tom' -p 'password
 ## Plain IMAP Example
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto imap -u 'tom' -p 'password' --dump-mail
+python3 maildumper.py -t 10.10.10.10 --proto imap -u 'thomas' -p 'password' --dump-mail
 ```
 
 ---
@@ -106,13 +106,13 @@ python3 maildumper.py -t 10.10.10.10 --proto imap -u 'tom' -p 'password' --dump-
 ### List POP3 Inbox
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto pop3s -u 'tom' -p 'password' --dump-inbox --insecure
+python3 maildumper.py -t 10.10.10.10 --proto pop3s -u 'thomas' -p 'password' --dump-inbox --insecure
 ```
 
 ### Dump POP3 Messages
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto pop3s -u 'tom' -p 'password' --dump-mail --insecure
+python3 maildumper.py -t 10.10.10.10 --proto pop3s -u 'thomas' -p 'password' --dump-mail --insecure
 ```
 
 ---
@@ -120,7 +120,7 @@ python3 maildumper.py -t 10.10.10.10 --proto pop3s -u 'tom' -p 'password' --dump
 ## POP3 STARTTLS Example
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto pop3-starttls -u 'tom' -p 'password' --dump-mail --insecure
+python3 maildumper.py -t 10.10.10.10 --proto pop3-starttls -u 'thomas' -p 'password' --dump-mail --insecure
 ```
 
 ---
@@ -128,7 +128,7 @@ python3 maildumper.py -t 10.10.10.10 --proto pop3-starttls -u 'tom' -p 'password
 ## Plain POP3 Example
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto pop3 -u 'tom' -p 'password' --dump-mail
+python3 maildumper.py -t 10.10.10.10 --proto pop3 -u 'thomas' -p 'password' --dump-mail
 ```
 
 ---
@@ -220,13 +220,13 @@ less mail_dump/INBOX/0001_seq-1_Subject.eml
 ### 1. Confirm Valid Credentials
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'tom' -p 'password' --dump-inbox --insecure
+python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'thomas' -p 'password' --dump-inbox --insecure
 ```
 
 ### 2. Dump All Mail
 
 ```bash
-python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'tom' -p 'password' --dump-mail --insecure
+python3 maildumper.py -t 10.10.10.10 --proto imaps -u 'thomas' -p 'password' --dump-mail --insecure
 ```
 
 ### 3. Search for Useful Artifacts
@@ -262,19 +262,19 @@ less mail_dump/INBOX/<message>.eml
 ## Example Commands
 
 ```bash
-python3 maildumper.py -t 10.129.42.195 --proto imaps -u 'tom' -p 'NMds732Js2761' --dump-inbox --insecure
+python3 maildumper.py -t 10.129.42.195 --proto imaps -u 'thomas' -p 'password123!' --dump-inbox --insecure
 ```
 
 ```bash
-python3 maildumper.py -t 10.129.42.195 --proto imaps -u 'tom' -p 'NMds732Js2761' --dump-mail --insecure
+python3 maildumper.py -t 10.129.42.195 --proto imaps -u 'thomas' -p 'password123!' --dump-mail --insecure
 ```
 
 ```bash
-python3 maildumper.py -t 10.129.42.195 --proto imaps -u 'tom' -p 'NMds732Js2761' --dump-inbox --dump-mail --insecure
+python3 maildumper.py -t 10.129.42.195 --proto imaps -u 'thomas' -p 'password123!' --dump-inbox --dump-mail --insecure
 ```
 
 ```bash
-python3 maildumper.py -t 10.129.42.195 --proto pop3s -u 'tom' -p 'NMds732Js2761' --dump-mail --insecure
+python3 maildumper.py -t 10.129.42.195 --proto pop3s -u 'thomas' -p 'password123!' --dump-mail --insecure
 ```
 
 ---
